@@ -54,3 +54,11 @@ nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--bg);
 header .menu{display:block;padding:6px 14px}.hire{display:none}
 nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--bg);flex-direction:column;gap:16px;padding:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+/* tablet */
+@media(min-width:640px) and (max-width:900px){.two,.three{grid-template-columns:1fr 1fr}.body{padding:22px}.foot{padding:14px 22px}.portrait{max-width:none}}
+/* phone */
+@media(max-width:640px){
+.code,.frame .code{padding:18px 14px;font-size:11.5px;line-height:2.1}.code p p,.code p+p:not(:last-child){padding-left:14px}
+.meta{gap:8px}.intro .btns{margin-bottom:32px}.body{padding:22px 20px}.foot{padding:14px 20px}.svc,.plan,.ben{padding:24px 20px}
+.status{flex-wrap:wrap;gap:10px}.marquee{font-size:24px;padding:12px 0}.links{flex-wrap:wrap}}
+@media(max-width:360px){.code,.frame .code{font-size:10.5px}}
