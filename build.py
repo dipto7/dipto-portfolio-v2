@@ -112,6 +112,6 @@ page = f'''<!DOCTYPE html>
 {quotes}
 <section class="wrap"><div class="cta rv"><div><h2>Have a project in mind?</h2><p>Designing systems for scale. Interfaces built for production.</p>{a(DRIBBBLE,"BOOK A CALL","btn solid")}</div>
 <p class="links">{a(DRIBBBLE,"Dribbble")}{a(BEHANCE,"Behance")}</p></div></section>
-</main><div class="giant" aria-hidden="true">PORTFOLIO</div>
+</main><div class="giant" aria-hidden="true">NAHIDUL</div>
 <script src="main.js"></script></body></html>'''
 open("index.html","w",encoding="utf-8").write(page)
