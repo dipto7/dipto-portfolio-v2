@@ -56,7 +56,7 @@ def head(tag, title, sub=""): return f'<span class="tag">{tag}</span><h2>{title}
 def ul(items): return "<ul>" + "".join(f"<li>{h(i)}</li>" for i in items) + "</ul>"
 dots = '<div class="bar"><i></i><i></i><i></i></div>'
 
-cards = "".join(f'<a class="card rv" href="{u}" {ext}>{dots}<div class="shot"><img src="img/{i}.png" alt="{h(t)}" loading="lazy"></div><div class="body"><h3>{h(t)}</h3><p>{h(d)}</p></div><div class="foot"><span class="kind">{g}</span><b>VIEW PROJECT →</b></div></a>' for i,t,d,g,u in PROJECTS)
+cards = "".join(f'<a class="card" href="{u}" {ext}>{dots}<div class="shot"><img src="img/{i}.jpg" alt="{h(t)}"></div><div class="body"><h3>{h(t)}</h3><p>{h(d)}</p></div><div class="foot"><span class="kind">{g}</span><b>VIEW PROJECT →</b></div></a>' for i,t,d,g,u in PROJECTS)
 services = "".join(f'<div class="svc rv" style="top:{96+n*18}px"><em>0{n+1} /</em><h3>{h(t)}</h3><p>{h(d)}</p>{ul(l)}</div>' for n,(t,d,l) in enumerate(SERVICES))
 plans = "".join(f'<div class="plan rv"><span class="tag">{n}</span><div class="price">Custom quote</div><p>{d}</p>{ul(l)}{a(DRIBBBLE,c,"btn")}</div>' for n,d,l,c in PLANS)
 benefits = "".join(f'<div class="ben rv"><i></i><h3>{t}</h3><p>{d}</p></div>' for t,d in BENEFITS)
