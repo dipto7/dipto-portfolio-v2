@@ -61,7 +61,6 @@ function Header() {
 const Hero = () => (
   <section className="wrap hero">
     <div className="intro">
-      <span className="tag">v2.0 LIVE</span>
       <h1>UI/UX Designer<br />&amp; Web Designer</h1>
       <p className="lead">From wireframes to polished pixels. I turn complex problems into intuitive, human-centred digital experiences.</p>
       <div className="btns"><a className="btn solid" href="#work">VIEW WORK</a><Out href={DRIBBBLE} className="btn">BOOK CALL</Out></div>
