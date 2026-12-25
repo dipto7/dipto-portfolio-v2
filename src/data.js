@@ -5,6 +5,20 @@ export const BEHANCE = "https://www.behance.net/nahidulislam_17";
 
 export const PROJECTS = [
   [
+    "p9",
+    "bhromonhat",
+    "Tour package marketplace for comparing verified travel agencies across Bangladesh.",
+    "UX/UI CASE STUDY",
+    "https://www.behance.net/gallery/259931525/bhromonhat-Tour-Package-Marketplace-UXUI-Case-Study"
+  ],
+  [
+    "p10",
+    "Sable",
+    "Fashion e-commerce mobile app for simple, fast and enjoyable clothes shopping.",
+    "MOBILE APP",
+    "https://www.behance.net/gallery/257882851/Sable-A-Modern-Fashion-Shopping-Experience"
+  ],
+  [
     "p1",
     "OBSIDN",
     "Men's leather goods and sunglasses e-commerce website with a bold, high-contrast look.",
@@ -17,20 +31,6 @@ export const PROJECTS = [
     "Botanical skincare e-commerce website with a soft, calm visual language.",
     "WEB DESIGN",
     "https://dribbble.com/shots/27937408-Careskn-Botanical-Skincare-E-commerce-Website"
-  ],
-  [
-    "p3",
-    "Academic Platform",
-    "Teacher dashboard designed with a human-centred design approach.",
-    "DASHBOARD",
-    "https://dribbble.com/shots/27752850-Academic-Platform-Dashboard-HCD-Approach"
-  ],
-  [
-    "p4",
-    "Luxury Travel",
-    "Travel and destination discovery landing page section.",
-    "LANDING PAGE",
-    "https://dribbble.com/shots/27737187-Luxury-Travel-Destination-Discovery-UI-Landing-Page-Section"
   ],
   [
     "p7",
