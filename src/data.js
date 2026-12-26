@@ -19,11 +19,11 @@ export const PROJECTS = [
     "https://www.behance.net/gallery/257882851/Sable-A-Modern-Fashion-Shopping-Experience"
   ],
   [
-    "p1",
-    "OBSIDN",
-    "Men's leather goods and sunglasses e-commerce website with a bold, high-contrast look.",
-    "E-COMMERCE",
-    "https://dribbble.com/shots/27950021-OBSIDN-Men-s-Leather-Goods-Sunglasses-E-commerce-Website"
+    "p11",
+    "Kothok",
+    "Podcast platform for listeners, creators and brands, with live audio and creator channels.",
+    "UX/UI CASE STUDY",
+    "https://www.behance.net/gallery/260471261/Kothok-Podcast-Platform-UXUI-Case-Study"
   ],
   [
     "p2",
